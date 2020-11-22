@@ -1,8 +1,8 @@
-# Structure of Organisation and Conferences
+# Structure of Organization and Conferences
 
-## Organisation
+## Organization
 
-An organisation is a group that is able to create projects and conferences. For example a club/society or companies.
+An organization is a group that is able to create projects and conferences. For example a club/society or companies.
 
 ## Project
 
