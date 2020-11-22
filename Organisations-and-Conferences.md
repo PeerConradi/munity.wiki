@@ -13,3 +13,6 @@ your organisation provides like: UN in the classroom. UN on Scools or Harvard Un
 ## Conference
 
 The conference is the actual conference that is determened by the start and end-Date. The conference as committees, participants and a team.
+
+## Example
+![Image](https://i.imgur.com/9LzW6XO.png)
